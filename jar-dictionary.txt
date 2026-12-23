@@ -102,6 +102,8 @@
 なかじま 中島
 ;; <Nagatsuka> Kento - composer:
 ながつか 永塚
+;; <Nanahi> - VoiSona vocal synthesis model:
+ななひ 七柊
 ;; <Hōshō> Marin(e) - v-tuber, singer:
 ほうしょう 宝鐘
 ;; <Maisaki> Nami - singer, composer:
